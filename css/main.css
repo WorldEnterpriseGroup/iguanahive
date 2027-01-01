@@ -1446,3 +1446,13 @@ label {
 
 
 
+
+/* contact buttons: let a long label wrap inside the button on narrow screens */
+.contact_form_container .store_button .btn-large {
+	height: auto;
+	min-height: 54px;
+	line-height: 22px;
+	padding-top: 16px;
+	padding-bottom: 16px;
+	white-space: normal;
+}
