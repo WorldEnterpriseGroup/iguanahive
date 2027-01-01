@@ -5,7 +5,6 @@ var App = { init: function() { App.HomepageHeight();
 							   App.MaxImage_Slider();          // homepage background - image slider
 							   App.MaxImage_Single();          // homepage background - vingle image
 							   App.ScrollToSomeplace();        // script resposible for smooth scrolling after clicking on menu item
-							   App.ContactForm();              // contact form
 							   App.Fit_Vids();                 // responsive videos
 							   App.Reviews();                  // reviews carousel
 							   App.Screenshots_Carousel();     // screenshots carousel 
@@ -111,14 +110,6 @@ var App = { init: function() { App.HomepageHeight();
     
     },
         
-    
-    // Contact Form
-    ContactForm: function() {
-	     "use strict";
-	    var options = {target: "#alert"}
-	    $("#contact-form").ajaxForm(options);
-    },
-    
     
     // Elements Animation
     Elements_animation: function() {
